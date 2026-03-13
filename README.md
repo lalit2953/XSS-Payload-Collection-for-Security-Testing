@@ -1,9 +1,3 @@
-Below is a **clean, professional `README.md`** version of your content suitable for a **GitHub repository**. It follows common open-source README structure and keeps a **security-research tone**.
-
-You can copy this directly into `README.md`.
-
----
-
 # Cross-Site Scripting (XSS): Detection, Exploitation and Prevention
 
 ## Introduction
